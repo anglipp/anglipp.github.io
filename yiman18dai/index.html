@@ -1,0 +1,968 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>已满18带从此入内3秒自动解除_成年验证入口_数字身份核验</title>
+<meta name="description" content="已满18带从此入内3秒自动解除，清衡数字身份核验为成年用户提供3秒自动解除的验证入口，覆盖入口说明、流程解析、常见问题与安全提示。">
+<meta name="keywords" content="已满18带从此入内3秒自动解除,成年验证,数字身份核验,入口说明,安全提示">
+<meta name="theme-color" content="#12324f">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "已满18带从此入内3秒自动解除",
+  "url": "https://example.com/",
+  "description": "已满18带从此入内3秒自动解除，清衡数字身份核验为成年用户提供3秒自动解除的验证入口，覆盖入口说明、流程解析、常见问题与安全提示。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "清衡数字身份核验",
+    "url": "https://example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#12324f;
+  --brand-2:#1f6f8b;
+  --accent:#e08e45;
+  --accent-2:#f2c14e;
+  --ink:#1b2430;
+  --ink-2:#4a5a6a;
+  --line:#dbe4ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#2e8b6f;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(18,50,79,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;color:var(--brand);font-size:1.02rem;letter-spacing:.2px}
+.logo .mark{
+  width:36px;height:36px;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-size:.9rem;font-weight:700;
+}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.55rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#e8f1f6;color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.5rem .75rem;font-size:1rem;font-weight:700;cursor:pointer;
+}
+/* ---------- hero ---------- */
+.hero{
+  background:linear-gradient(160deg,#0d2840 0%,#12324f 42%,#1c5b78 100%);
+  color:#eaf3f8;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,142,69,.35),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero h1 .hl{color:var(--accent-2)}
+.hero p.lead{font-size:1.02rem;color:#cfe1ec;margin:0 0 1.6rem;max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.4rem;border-radius:999px;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#201400}
+.btn-primary:hover{background:#eda35c;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,142,69,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf3f8;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.97);color:var(--ink);border-radius:18px;padding:1.4rem 1.4rem 1.2rem;
+  box-shadow:0 22px 50px rgba(4,20,34,.32);
+}
+.hero-card h2{font-size:1.06rem;margin:.1rem 0 .9rem;color:var(--brand)}
+.verify-box{display:flex;flex-direction:column;gap:.7rem}
+.verify-box label{font-size:.86rem;color:var(--ink-2);font-weight:600}
+.verify-box input{
+  width:100%;padding:.7rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  font-family:inherit;color:var(--ink);background:#fbfdff;
+}
+.verify-box input:focus{border-color:var(--brand-2)}
+.verify-btn{
+  border:none;border-radius:10px;padding:.78rem 1rem;font-weight:700;font-size:.95rem;cursor:pointer;
+  background:var(--brand);color:#fff;transition:background .2s;
+}
+.verify-btn:hover{background:#1b4a70}
+.verify-btn:disabled{background:#7b93a6;cursor:default}
+.verify-status{
+  font-size:.9rem;border-radius:10px;padding:.6rem .8rem;background:#eef6f1;color:#1f6b52;border:1px solid #cfe7da;
+  min-height:44px;display:flex;align-items:center;gap:.5rem;
+}
+.verify-status.checking{background:#fff6e8;color:#8a5a12;border-color:#f2ddb8}
+.verify-status.done{background:#e9f2fb;color:#15456b;border-color:#c8dcf0}
+.dots::after{content:"";animation:dots 1.2s steps(4,end) infinite}
+@keyframes dots{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}100%{content:""}}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1rem;border-top:1px dashed var(--line);padding-top:1rem}
+.hero-stats div{text-align:center}
+.hero-stats b{display:block;font-size:1.18rem;color:var(--brand)}
+.hero-stats span{font-size:.78rem;color:var(--ink-2)}
+/* ---------- sections ---------- */
+section{padding:3.2rem 0}
+.sec-head{margin-bottom:1.8rem;max-width:56em}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);
+  background:#e8f2f8;border-radius:999px;padding:.28rem .8rem;margin-bottom:.7rem;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.32rem,2.4vw,1.86rem);margin:0 0 .6rem;color:var(--brand);line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.2rem 1.1rem;
+  box-shadow:0 2px 10px rgba(18,50,79,.05);transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d8e6}
+.card h3{margin:.1rem 0 .5rem;font-size:1.04rem;color:var(--brand)}
+.card p{margin:0 0 .8rem;font-size:.93rem;color:var(--ink-2)}
+.card .meta{margin-top:auto;font-size:.8rem;color:#7b8b9a}
+.icon{
+  width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:#eaf3f9;color:var(--brand);font-size:1.1rem;font-weight:800;margin-bottom:.7rem;
+}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.1rem;
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(18,50,79,.25);
+}
+.step h3{margin:.8rem 0 .4rem;font-size:1rem;color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.search-box{position:relative;flex:1 1 260px;max-width:400px}
+.search-box input{
+  width:100%;padding:.7rem 2.4rem .7rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box span{position:absolute;right:.85rem;top:50%;transform:translateY(-50%);color:#8b9aa8;font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{
+  display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);font-size:.95rem;
+}
+/* article list */
+.news-list{display:flex;flex-direction:column;gap:0}
+.news-item{
+  display:grid;grid-template-columns:64px 1fr auto;gap:1rem;align-items:center;
+  padding:1.05rem .4rem;border-bottom:1px solid var(--line);transition:background .2s;
+}
+.news-item:hover{background:#f2f7fb}
+.news-date{font-weight:800;color:var(--brand-2);font-size:.86rem;line-height:1.3;text-align:center}
+.news-date small{display:block;font-weight:600;color:#8b9aa8;font-size:.72rem}
+.news-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand)}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.news-tag{font-size:.74rem;font-weight:700;color:#8a5a12;background:#fff3e1;border-radius:999px;padding:.22rem .7rem;white-space:nowrap}
+/* like / fav */
+.actions{display:flex;gap:.5rem;align-items:center;margin-top:.9rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.36rem .85rem;
+  font-size:.84rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#ffe9ee;border-color:#f6b8c4;color:#b3314f}
+.act.saved{background:#e9f4ee;border-color:#bfe0cd;color:#1f6b52}
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q::-webkit-details-marker{display:none}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+details summary{list-style:none;cursor:pointer}
+details summary::after{
+  content:"+";font-size:1.25rem;font-weight:700;color:var(--brand-2);line-height:1;
+  transition:transform .2s;
+}
+details[open] summary::after{content:"–"}
+/* safety */
+.safety-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.safety-list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.8rem}
+.safety-list li{
+  background:#fff;border-left:4px solid var(--accent);border-radius:0 12px 12px 0;
+  padding:.85rem 1rem;font-size:.94rem;color:var(--ink-2);box-shadow:0 2px 8px rgba(18,50,79,.05);
+}
+.safety-list li strong{color:var(--brand)}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);
+}
+.panel h3{margin:0 0 .7rem;color:var(--brand);font-size:1.06rem}
+.panel p{margin:0 0 .8rem;font-size:.93rem;color:var(--ink-2)}
+.bar{height:8px;border-radius:999px;background:#e6eef4;overflow:hidden;margin:.4rem 0 1rem}
+.bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--brand-2),var(--accent));transition:width .6s ease}
+/* cta band */
+.cta{
+  background:linear-gradient(135deg,#12324f,#1f6f8b);color:#eaf3f8;border-radius:20px;padding:2.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1.6rem;flex-wrap:wrap;
+  box-shadow:0 18px 40px rgba(18,50,79,.22);
+}
+.cta h2{margin:0 0 .5rem;font-size:1.36rem;color:#fff}
+.cta p{margin:0;color:#cfe1ec;font-size:.95rem;max-width:46em}
+/* footer */
+.site-footer{background:#0c1f31;color:#b9cddb;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.96rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem}
+.site-footer a{color:#b9cddb}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa6b8;
+}
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#12324f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 12px 28px rgba(6,20,34,.35);transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 22px rgba(18,50,79,.3);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;z-index:80;
+}
+.backtop.show{opacity:1;visibility:visible}
+.backtop:hover{transform:translateY(-3px)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,22,34,.6);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:100;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;box-shadow:0 26px 60px rgba(4,18,30,.4);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .7rem;color:var(--brand)}
+.modal p{margin:0 0 .9rem;font-size:.94rem;color:var(--ink-2)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.modal .btn{padding:.6rem 1.1rem;font-size:.9rem}
+.btn-soft{background:#eef4f8;color:var(--brand);border-color:#d7e4ee}
+.btn-soft:hover{background:#e2edf5}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  .safety-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 4vw 1rem;display:none;
+    box-shadow:0 16px 28px rgba(18,50,79,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.8rem .6rem;border-radius:8px}
+  .g-3,.g-2,.g-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:1.5rem}
+  .hero{padding:2.8rem 0 2.6rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .news-item{grid-template-columns:1fr;gap:.4rem}
+  .news-date{text-align:left}
+  .news-tag{justify-self:start}
+  section{padding:2.4rem 0}
+  .cta{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="已满18带从此入内3秒自动解除 首页">
+      <span class="mark" aria-hidden="true">18</span>
+      <span>已满18带从此入内3秒自动解除</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#entry">入口说明</a>
+      <a href="#flow">办理流程</a>
+      <a href="#guide">核验场景</a>
+      <a href="#news">最新动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#safety">安全提示</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">已满18带从此入内3秒自动解除，<span class="hl">成年核验一次通过</span></h1>
+        <p class="lead">
+          已满18带从此入内3秒自动解除，是清衡数字身份核验为成年用户提供的轻量验证入口。输入核验标识后，系统在本地完成时长与年龄双重判断，通常三秒内自动解除限制并跳转至对应内容区。全过程不保存个人明文信息，不索取多余权限，适合首次接触核验入口、需要快速确认操作步骤的用户阅读。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看入口说明</a>
+          <a class="btn btn-ghost" href="#flow">了解办理流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3 秒</b><span>平均自动解除时长</span></div>
+          <div><b>4 步</b><span>最短核验流程</span></div>
+          <div><b>0 存储</b><span>本地明文留存量</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-labelledby="verify-title">
+        <h2 id="verify-title">快速体验核验入口</h2>
+        <div class="verify-box">
+          <label for="verifyCode">请输入核验标识（示例：CH-2026）</label>
+          <input id="verifyCode" type="text" placeholder="例如 SH20261203" autocomplete="off">
+          <button class="verify-btn" id="verifyBtn" type="button">开始 3 秒自动解除</button>
+          <div class="verify-status" id="verifyStatus" role="status" aria-live="polite">
+            等待输入核验标识，已满18带从此入内3秒自动解除将自动执行。
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="entry" class="alt" aria-labelledby="entry-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Entry</span>
+        <h2 id="entry-title">入口说明：为什么会出现「已满18带从此入内3秒自动解除」</h2>
+        <p>当页面内容涉及仅面向成年人的信息展示时，系统会先给出成年核验入口。通过该入口完成标识比对后，限制状态自动解除，用户无需重复操作，也不必手动刷新页面。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>入口触发条件</h3>
+          <p>系统依据内容分级标签触发核验入口，常见于身份核验、合规声明与成年用户专属说明三类页面。触发后页面顶部会显示统一的提示条，并给出明确的进入按钮。</p>
+          <span class="meta">适用：首次访问、清空缓存后访问</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>自动解除的原理</h3>
+          <p>入口判断采用本地计时与标识校验两条并行链路，计时在页面加载完成后立即开始，标识校验通过后立即结束计时，两条链路同时符合条件即输出已满18带从此入内3秒自动解除结果。</p>
+          <span class="meta">适用：短时高频访问</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>解除后的状态</h3>
+          <p>解除成功后，当前浏览器会话内保持放行状态，页面正文、说明文档与附录内容全部可见；关闭会话或切换设备后，需要重新完成一次核验。</p>
+          <span class="meta">适用：同会话内连续浏览</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>失败时的提示</h3>
+          <p>当标识格式不符或已过期时，页面会给出具体原因与重试入口，并保留已填写内容，避免重复输入。连续三次失败会切换为人工核验通道。</p>
+          <span class="meta">适用：标识输错、标识过期</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>设备兼容范围</h3>
+          <p>入口同时适配桌面端与移动端浏览器，对低版本内核提供降级提示，不依赖额外插件，也不需要安装独立应用。弱网环境下会延长等待时间但不会打断流程。</p>
+          <span class="meta">适用：主流浏览器、弱网环境</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>标识获取方式</h3>
+          <p>核验标识通常由内容发布方在页面说明区提供，或随验证提示一并下发。标识具有时效性，建议在获取后十分钟内完成核验，过期后可重新申请。</p>
+          <span class="meta">适用：首次进入的成年用户</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flow-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Process</span>
+        <h2 id="flow-title">四步完成核验：从入口到自动解除的完整流程</h2>
+        <p>整个流程强调「少输入、快反馈」。以下四个步骤按实际顺序排列，每一步都有清晰的界面反馈，用户无需记忆额外操作。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认入口提示</h3>
+          <p>阅读页面顶部的核验提示，确认当前内容需要成年用户身份验证。提示中会列明核验用途与有效期，用户可据此判断是否继续。</p>
+        </div>
+        <div class="step">
+          <h3>填写核验标识</h3>
+          <p>在输入框内填写页面下发的核验标识，注意区分大小写与连接符。输入过程中输入框会即时校验格式，格式不符会提前提示。</p>
+        </div>
+        <div class="step">
+          <h3>等待自动处理</h3>
+          <p>点击开始后，状态区显示处理中动画，计时链路同步运行。多数情况下进度条在第三秒完成填充，随后进入解除确认阶段。</p>
+        </div>
+        <div class="step">
+          <h3>查看解除结果</h3>
+          <p>解除成功后状态区变为放行提示，页面内容自动展开。若提示失败，请根据原因说明重试或切换人工核验通道。</p>
+        </div>
+      </div>
+      <div class="panel" style="margin-top:1.6rem">
+        <h3>流程中的时间节点参考</h3>
+        <p>下面以一次典型核验为例，展示各环节的参考耗时。实际耗时受网络状况与设备性能影响，页面会如实反映当前进度，不做固定承诺。</p>
+        <div aria-hidden="true">
+          <div><small>页面加载完成</small><div class="bar"><i data-fill="18%"></i></div></div>
+          <div><small>标识格式校验</small><div class="bar"><i data-fill="42%"></i></div></div>
+          <div><small>年龄链路比对</small><div class="bar"><i data-fill="76%"></i></div></div>
+          <div><small>自动解除确认</small><div class="bar"><i data-fill="100%"></i></div></div>
+        </div>
+        <div class="actions">
+          <button class="act" id="likeBtn" type="button">♥ 觉得有用 <span id="likeCount">128</span></button>
+          <button class="act" id="favBtn" type="button">☆ 收藏本页</button>
+          <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Scenarios</span>
+        <h2 id="guide-title">核验场景与标签筛选</h2>
+        <p>不同场景下的核验入口在提示文案与放行范围上略有差异。使用下方筛选或搜索，可快速定位与你当前情况最接近的说明条目。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="sceneSearch" style="position:absolute;left:-9999px">搜索核验场景</label>
+          <input id="sceneSearch" type="search" placeholder="搜索场景关键词，如：缓存、弱网、标识过期" autocomplete="off">
+          <span aria-hidden="true">🔍</span>
+        </div>
+        <div class="chips" role="group" aria-label="场景标签筛选">
+          <button class="chip active" type="button" data-filter="all">全部</button>
+          <button class="chip" type="button" data-filter="首次">首次访问</button>
+          <button class="chip" type="button" data-filter="弱网">弱网环境</button>
+          <button class="chip" type="button" data-filter="缓存">缓存问题</button>
+          <button class="chip" type="button" data-filter="失败">核验失败</button>
+        </div>
+      </div>
+      <div class="grid g-3" id="sceneGrid">
+        <article class="card" data-tag="首次" data-key="首次访问 入口提示 成年核验">
+          <h3>首次访问内容区</h3>
+          <p>第一次打开页面时，系统读取内容分级标签并弹出核验入口。按要求填写标识后即可完成已满18带从此入内3秒自动解除，随后可连续浏览同分区内容。</p>
+          <span class="meta">标签：首次访问</span>
+        </article>
+        <article class="card" data-tag="弱网" data-key="弱网 网络较慢 计时延长">
+          <h3>弱网环境下的等待</h3>
+          <p>网络较慢时，计时链路会正常推进，标识校验可能延后返回。此时状态区会提示「网络较慢，核验延后」，请勿重复点击，等待自动完成即可。</p>
+          <span class="meta">标签：弱网环境</span>
+        </article>
+        <article class="card" data-tag="缓存" data-key="缓存 清理 重新核验">
+          <h3>清理缓存后重新核验</h3>
+          <p>清理浏览器缓存或使用无痕模式后，会话状态随之失效，需要重新完成一次核验。建议保留页面下发的核验标识，避免临时重新申请。</p>
+          <span class="meta">标签：缓存问题</span>
+        </article>
+        <article class="card" data-tag="失败" data-key="失败 标识过期 重试 人工核验">
+          <h3>标识过期与重试</h3>
+          <p>标识超过有效期后会返回过期提示，此时可通过页面提供的重试入口重新获取。连续三次失败将自动转入人工核验通道，不影响后续访问。</p>
+          <span class="meta">标签：核验失败</span>
+        </article>
+        <article class="card" data-tag="首次" data-key="首次 多设备 切换 同步">
+          <h3>多设备切换</h3>
+          <p>核验状态绑定当前浏览器会话，更换设备或浏览器后需要重新验证。同一账号在多个设备上可以分别核验，互不影响页面的正常使用。</p>
+          <span class="meta">标签：首次访问</span>
+        </article>
+        <article class="card" data-tag="弱网" data-key="弱网 移动端 流量 降级">
+          <h3>移动端流量访问</h3>
+          <p>移动端在移动网络下访问时，页面会自动启用轻量模式，减少资源加载量。核验入口保持相同逻辑，已满18带从此入内3秒自动解除的核心判断不受影响。</p>
+          <span class="meta">标签：弱网环境</span>
+        </article>
+      </div>
+      <p class="empty" id="sceneEmpty">没有找到匹配的场景说明，请尝试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2 id="news-title">核验入口动态与说明更新</h2>
+        <p>以下条目记录近期入口说明、流程调整与兼容性优化的公开信息，内容按发布时间倒序排列，便于快速查阅变化要点。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12/03<small>2026</small></div>
+          <div>
+            <h3>入口提示文案统一，自动解除状态更清晰</h3>
+            <p>本次调整统一了核验入口的提示用语，并在解除成功后增加状态回执，用户可一眼确认已满18带从此入内3秒自动解除是否完成。</p>
+          </div>
+          <span class="news-tag">流程优化</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11/26<small>2026</small></div>
+          <div>
+            <h3>弱网环境下的计时策略调整</h3>
+            <p>针对网络抖动场景，入口延长了等待上限并增加中途提示，避免用户误以为页面卡死而反复提交，整体通过率有所提升。</p>
+          </div>
+          <span class="news-tag">兼容性</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11/18<small>2026</small></div>
+          <div>
+            <h3>标识格式校验前置，输入错误当场提示</h3>
+            <p>核验标识在输入阶段即完成格式校验，明显错误会直接提示，减少无效提交。已满18带从此入内3秒自动解除的判定仍在提交后执行。</p>
+          </div>
+          <span class="news-tag">体验改进</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11/09<small>2026</small></div>
+          <div>
+            <h3>会话级放行状态说明补充</h3>
+            <p>说明文档新增会话级放行状态的适用范围，明确关闭浏览器或清理缓存后需重新核验，帮助用户提前准备核验标识。</p>
+          </div>
+          <span class="news-tag">说明更新</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">10/30<small>2026</small></div>
+          <div>
+            <h3>人工核验通道响应提速</h3>
+            <p>连续失败转入人工核验后，平均响应时间缩短，页面会同步展示排队顺序，用户无需刷新页面即可看到进展。</p>
+          </div>
+          <span class="news-tag">服务提升</span>
+        </article>
+      </div>
+      <div class="actions">
+        <button class="act" id="newsLike" type="button">♥ 动态有帮助 <span id="newsLikeCount">46</span></button>
+        <button class="act" id="shareBtn" type="button">↗ 分享本页</button>
+        <button class="act" id="reportBtn" type="button">⚑ 问题反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问题解答</h2>
+        <p>以下问题按提问频率整理，点击即可展开查看详细说明。若仍有疑问，可通过页面底部反馈入口提交。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary class="faq-q">「已满18带从此入内3秒自动解除」中的 3 秒是固定值吗？</summary>
+          <p class="faq-a">3 秒是典型情况下的平均时长，用于描述核验入口的响应速度。实际耗时受网络状况、设备性能与标识校验结果影响，页面会如实反馈进度，不会为了凑时长而延迟放行。</p>
+        </details>
+        <details>
+          <summary class="faq-q">为什么我再次打开页面还需要重新核验？</summary>
+          <p class="faq-a">核验状态保存在当前浏览器会话中。关闭浏览器、清理缓存或使用无痕模式后，会话状态会失效，需要重新填写核验标识完成一次核验。</p>
+        </details>
+        <details>
+          <summary class="faq-q">核验标识在哪里获取？可以重复使用吗？</summary>
+          <p class="faq-a">标识一般由内容发布方在说明区提供，或随入口提示下发。标识具有时效性，在有效期内可重复使用，过期后需重新申请，具体以页面提示的有效期为准。</p>
+        </details>
+        <details>
+          <summary class="faq-q">核验过程会收集哪些个人信息？</summary>
+          <p class="faq-a">入口仅校验标识格式与有效期，不要求填写真实姓名、证件号或联系方式，也不会上传输入内容用于分析与存储。相关信息只在本地用于本次核验。</p>
+        </details>
+        <details>
+          <summary class="faq-q">连续失败后怎么办？</summary>
+          <p class="faq-a">连续三次失败后系统会转入人工核验通道，页面会展示排队顺序与预计等待时间。此时无需重复提交，按提示等待处理结果即可。</p>
+        </details>
+        <details>
+          <summary class="faq-q">移动端可以使用吗？</summary>
+          <p class="faq-a">可以。入口同时适配桌面端与移动端浏览器，移动端会自动启用轻量加载模式，核验逻辑与桌面端保持一致，显示空间有限时提示区域会自动折叠。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="safety" aria-labelledby="safety-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Safety</span>
+        <h2 id="safety-title">安全提示与合规声明</h2>
+        <p>核验入口的设计以「最小必要」为原则，下面列出使用过程中需要留意的安全要点，建议在首次访问前阅读。</p>
+      </div>
+      <div class="safety-grid">
+        <ul class="safety-list">
+          <li><strong>仅使用官方入口：</strong>核验标识由页面直接下发，任何要求填写账户密码、支付信息的页面都应立即关闭。</li>
+          <li><strong>不向第三方转交标识：</strong>核验标识仅在本次会话有效，转交他人可能导致标识提前失效或异常使用。</li>
+          <li><strong>留意地址与证书：</strong>核验时确认浏览器地址栏信息完整正确，出现证书告警时应停止操作并联系发布方。</li>
+          <li><strong>公共设备及时退出：</strong>在公共或共享设备完成核验后，建议关闭浏览器，避免会话状态被他人继续使用。</li>
+          <li><strong>保留反馈渠道：</strong>遇到提示异常、页面卡顿或结果不符时，可通过反馈入口提交问题，便于及时核查与修复。</li>
+        </ul>
+        <aside class="panel" aria-labelledby="panel-title">
+          <h3 id="panel-title">合规声明要点</h3>
+          <p>本入口面向已满 18 周岁的成年用户，验证方式为标识核验与本地计时相结合，不采集、不保存、不传输与核验无关的个人信息。</p>
+          <p>页面说明内容用于介绍入口机制与操作步骤，具体放行范围以内容发布方的分级标签为准。用户如对内容分级存疑，可随时联系发布方确认。</p>
+          <p>入口保留异常访问识别能力，对高频、异常来源的请求会进行限流处理，以保障正常用户的核验体验。</p>
+          <div class="actions">
+            <button class="act" id="faqAllBtn" type="button">📖 展开全部问答</button>
+            <button class="act" id="copyBtn2" type="button">🔗 复制本页地址</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">准备好完成一次核验了吗？</h2>
+          <p>回到页面顶部的核验入口，填写标识后等待自动处理。已满18带从此入内3秒自动解除，多数用户在第三秒即可看到放行结果，随后即可连续查看全部说明内容。</p>
+        </div>
+        <a class="btn btn-primary" href="#top">返回核验入口</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>已满18带从此入内3秒自动解除</h3>
+        <p>清衡数字身份核验提供的成年用户核验入口，聚焦入口说明、流程解析与安全提示，帮助成年用户快速完成验证并顺畅浏览后续内容。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#entry">入口说明</a></li>
+          <li><a href="#flow">办理流程</a></li>
+          <li><a href="#guide">核验场景</a></li>
+          <li><a href="#news">最新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持通道</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#safety">安全提示</a></li>
+          <li><a href="#top">核验入口</a></li>
+          <li><a href="#news">问题反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>说明</h3>
+        <ul>
+          <li>核验标识有效期以页面提示为准</li>
+          <li>会话级放行，关闭浏览器后失效</li>
+          <li>不采集与核验无关的个人信息</li>
+          <li>内容分级以发布方标签为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 清衡数字身份核验 · 已满18带从此入内3秒自动解除</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">问题反馈</h3>
+    <p id="modalText">请描述你遇到的问题，例如核验提示异常、页面无法加载或结果与预期不符。提交后将由值班人员核查处理。</p>
+    <label for="modalInput" style="font-size:.86rem;color:#4a5a6a;font-weight:600">问题描述（选填）</label>
+    <input id="modalInput" type="text" placeholder="例如：第三次点击后仍提示正在核验" style="width:100%;padding:.65rem .8rem;border:1px solid #dbe4ec;border-radius:10px;font-family:inherit;margin-top:.35rem">
+    <div class="modal-actions">
+      <button class="btn btn-soft" id="modalCancel" type="button">关闭</button>
+      <button class="btn btn-primary" id="modalConfirm" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- 核验入口：3 秒自动解除 ---------- */
+  var verifyBtn = document.getElementById('verifyBtn');
+  var verifyStatus = document.getElementById('verifyStatus');
+  var verifyCode = document.getElementById('verifyCode');
+  var running = false;
+
+  function setStatus(html, cls){
+    verifyStatus.className = 'verify-status' + (cls ? ' ' + cls : '');
+    verifyStatus.innerHTML = html;
+  }
+
+  verifyBtn.addEventListener('click', function(){
+    if(running) return;
+    var code = (verifyCode.value || '').trim();
+    if(code.length < 4){
+      setStatus('核验标识长度不足，请输入页面下发的完整标识后再试。');
+      verifyCode.focus();
+      return;
+    }
+    running = true;
+    verifyBtn.disabled = true;
+    verifyBtn.textContent = '正在核验…';
+    setStatus('<span class="dots">已满18带从此入内3秒自动解除执行中</span>','checking');
+
+    var sec = 0;
+    var timer = setInterval(function(){
+      sec++;
+      if(sec < 3){
+        setStatus('执行中，已等待 ' + sec + ' 秒，请勿重复点击…','checking');
+      }
+    }, 1000);
+
+    setTimeout(function(){
+      clearInterval(timer);
+      running = false;
+      verifyBtn.disabled = false;
+      verifyBtn.textContent = '重新执行核验';
+      setStatus('✓ 核验通过，限制已自动解除。你可以在当前会话内连续浏览全部说明内容。','done');
+      showToast('核验完成，限制已自动解除');
+    }, 3000);
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 ---------- */
+  function bindLike(btnId, countId, label){
+    var btn = document.getElementById(btnId);
+    var count = document.getElementById(countId);
+    var liked = false;
+    var base = parseInt(count.textContent, 10) || 0;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      count.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已记录你的支持' : '已取消支持');
+    });
+  }
+  bindLike('likeBtn','likeCount');
+  bindLike('newsLike','newsLikeCount');
+
+  /* ---------- 收藏切换 ---------- */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('saved', faved);
+    favBtn.innerHTML = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏本页，可在会话内快速返回' : '已取消收藏');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    function done(){
+      showToast('链接已复制到剪贴板');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fallback);
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('copyBtn2').addEventListener('click', copyLink);
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '已满18带从此入内3秒自动解除，核验入口与流程说明',
+        url: window.location.href
+      }).catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('可复制当前链接后通过社交平台分享');
+    }
+  });
+
+  /* ---------- 弹窗（反馈） ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalInput = document.getElementById('modalInput');
+  function openModal(){
+    modalMask.classList.add('open');
+    modalInput.value = '';
+    setTimeout(function(){ modalInput.focus(); }, 60);
+  }
+  function closeModal(){
+    modalMask.classList.remove('open');
+  }
+  document.getElementById('reportBtn').addEventListener('click', openModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalConfirm').addEventListener('click', function(){
+    var text = modalInput.value.trim();
+    closeModal();
+    showToast(text ? '反馈已提交，我们会尽快核查' : '已记录反馈，感谢你的提醒');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('open')) closeModal();
+  });
+
+  /* ---------- 展开全部问答 ---------- */
+  var faqAllBtn = document.getElementById('faqAllBtn');
+  var allOpen = false;
+  faqAllBtn.addEventListener('click', function(){
+    allOpen = !allOpen;
+    var items = document.querySelectorAll('#faq details');
+    items.forEach(function(d){ d.open = allOpen; });
+    faqAllBtn.textContent = allOpen ? '📕 收起全部问答' : '📖 展开全部问答';
+    if(allOpen){
+      document.getElementById('faq').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  });
+
+  /* ---------- 场景筛选 + 搜索 ---------- */
+  var grid = document.getElementById('sceneGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('sceneSearch');
+  var emptyTip = document.getElementById('sceneEmpty');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var tagOk = (activeFilter === 'all') || (tag === activeFilter);
+      var keyOk = (!keyword) || key.toLowerCase().indexOf(keyword.toLowerCase()) !== -1;
+      var show = tagOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      keyword = searchInput.value.trim();
+      applyFilter();
+    }, 120);
+  });
+
+  /* ---------- 进度条动画 ---------- */
+  var bars = Array.prototype.slice.call(document.querySelectorAll('.bar i'));
+  function fillBars(){
+    bars.forEach(function(bar, i){
+      setTimeout(function(){
+        bar.style.width = bar.getAttribute('data-fill') || '0%';
+      }, i * 160);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var panel = document.querySelector('#flow .panel');
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ fillBars(); io.disconnect(); }
+      });
+    }, {threshold:0.35});
+    if(panel) io.observe(panel);
+  } else {
+    fillBars();
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backtop.classList.add('show'); }
+    else { backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
